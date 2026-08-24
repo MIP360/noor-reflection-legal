@@ -3,27 +3,43 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#FAF6EC" />
 <title>Support — Noor Reflection</title>
 <style>
-  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     max-width: 640px;
     margin: 0 auto;
     padding: 48px 24px 96px;
-    line-height: 1.65;
+    line-height: 1.7;
     color: #1f2a24;
     background: #FAF6EC;
   }
-  @media (prefers-color-scheme: dark) {
-    body { background: #14180f; color: #ece7d8; }
-    a { color: #9ecb9e; }
-    .card { background: #1c2117; border-color: #2c3324; }
+  h1 { font-size: 2rem; margin-bottom: 4px; color: #1f2a24; }
+  p { color: #1f2a24; }
+  a { color: #2d5940; }
+  .card {
+    background: #ffffff;
+    border: 1px solid #d8d2bf;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 24px 0;
   }
-  h1 { font-size: 2rem; margin-bottom: 4px; }
-  a { color: #3d6b4c; }
-  .card { background: #fff; border: 1px solid #e5e0d0; border-radius: 12px; padding: 20px 24px; margin: 24px 0; }
-  .btn { display: inline-block; background: #3d6b4c; color: #fff !important; padding: 12px 20px; border-radius: 10px; text-decoration: none; margin-top: 8px; }
+  .card p { color: #1f2a24; }
+  .card em { color: #16221a; font-style: normal; font-weight: 600; }
+  .btn {
+    display: inline-block;
+    background: #2d5940;
+    color: #ffffff !important;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 8px;
+  }
+  .footer-links { color: #1f2a24; }
+  .footer-links a { font-weight: 600; }
 </style>
 </head>
 <body>
@@ -42,7 +58,7 @@
     <p><em>Deleting your account and data:</em> In the app, go to Profile → Settings → "Delete my account."</p>
   </div>
 
-  <p>
+  <p class="footer-links">
     <a href="./privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="./terms.html">Terms of Service</a>
   </p>
 </body>
